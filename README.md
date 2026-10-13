@@ -41,10 +41,6 @@ Create a desktop shortcut for opening your favorite website in the browser
 [![vikdevelop/DesktopLinkCreator - GitHub](https://gh-card.dev/repos/vikdevelop/DesktopLinkCreator.svg)](https://github.com/vikdevelop/DesktopLinkCreator)
 
 ## Electron Apps
-### Photocrea (photopea_app)
-Electron and WebkitGTK wrapper of the Photopea online editor
-
-[![vikdevelop/photopea_app - GitHub](https://gh-card.dev/repos/vikdevelop/photopea_app.svg)](https://github.com/vikdevelop/photopea_app)
 ### Penpot
 The Open-Source design & prototyping platform (Electron wrapper)
 
