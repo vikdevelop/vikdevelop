@@ -17,45 +17,48 @@ I started using 🐧Linux in 2020; it was about Linux Mint Cinnamon, and I've be
 #### ✉️ vikdevelop@proton.me
 
 # Stats
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/vikdevelop?cardType=level&fontFamily=Actor&preferLogin=false)](https://git.io/awesome-stats-card)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vikdevelop&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=vikdevelop&include_all_commits=true&theme=transparent)
 
 # My Apps
 ## GTK Apps
 ### SaveDesktop
 Save your desktop environment configuration with one click
 
-[![vikdevelop/savedesktop - GitHub](https://gh-card.dev/repos/vikdevelop/savedesktop.svg)](https://github.com/vikdevelop/savedesktop)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2FSaveDesktop&theme=transparent)](https://github.com/vikdevelop/SaveDesktop)
+
 ### Timer
 Simple Countdown Timer
 
-[![vikdevelop/timer - GitHub](https://gh-card.dev/repos/vikdevelop/timer.svg)](https://github.com/vikdevelop/timer)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2Ftimer&theme=transparent)](https://github.com/vikdevelop/timer)
 
 ### Binary translator
 Translate text to binary and vice versa.
 
-[![vikdevelop/BinaryTranslator - GitHub](https://gh-card.dev/repos/vikdevelop/BinaryTranslator.svg)](https://github.com/vikdevelop/BinaryTranslator)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2FBinaryTranslator&theme=transparent)](https://github.com/vikdevelop/BinaryTranslator)
 
 ### Desktop Link Creator
 Create a desktop shortcut for opening your favorite website in the browser 
 
-[![vikdevelop/DesktopLinkCreator - GitHub](https://gh-card.dev/repos/vikdevelop/DesktopLinkCreator.svg)](https://github.com/vikdevelop/DesktopLinkCreator)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2FDesktopLinkCreator&theme=transparent)](https://github.com/vikdevelop/DesktopLinkCreator)
 
 ## Electron Apps
 ### Penpot
 The Open-Source design & prototyping platform (Electron wrapper)
 
-[![vikdevelop/penpot-electron - GitHub](https://gh-card.dev/repos/vikdevelop/penpot-electron.svg)](https://github.com/vikdevelop/penpot-electron)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2Fpenpot-electron&theme=transparent)](https://github.com/vikdevelop/penpot-electron)
 
 ### Canva
 Electron wrapper of the Canva web application
 
-[![vikdevelop/canvadesktop - GitHub](https://gh-card.dev/repos/vikdevelop/canvadesktop.svg)](https://github.com/vikdevelop/canvadesktop)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2Fcanvadesktop&theme=transparent)](https://github.com/vikdevelop/canvadesktop)
+
 ## CLI Apps
 ### apm
 Simple CLI AppImage Package Manager
 
-[![vikdevelop/apm - GitHub](https://gh-card.dev/repos/vikdevelop/apm.svg)](https://github.com/vikdevelop/apm)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2Fapm&theme=transparent)](https://github.com/vikdevelop/apm)
+
 ### fedora-postinstall-config
 Simple Python script for post-configuration of the Fedora Linux distro
 
-[![vikdevelop/fedora-postinstall-config - GitHub](https://gh-card.dev/repos/vikdevelop/fedora-postinstall-config.svg)](https://github.com/vikdevelop/fedora-postinstall-config)
+[![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2Ffedora-postinstall-config&theme=transparent)](https://github.com/vikdevelop/fedora-postinstall-config)
