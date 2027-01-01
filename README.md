@@ -1,21 +1,18 @@
 <div align=center>
-  <img align="center" width="128" height="128" src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/83600218?v=4?s=400&u=d30959d4727970aa7701bdf8a7f862313fca56fb&v=4&h=256&w=256&fit=cover&mask=circle&maxage=7d">
-<h1 align=center>Viktor</h1>
-<i align=center>@vikdevelop</i>
+  <img width="128" height="128" src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/83600218?v=4?s=400&u=d30959d4727970aa7701bdf8a7f862313fca56fb&v=4&h=256&w=256&fit=cover&mask=circle&maxage=7d">
+<h1>Viktor</h1>
+<i>@vikdevelop</i>
 
-</div>
+<b>✉️ vikdevelop@proton.me</b>
 
-# About Me
+<br>
+
 I am a Linux software enthusiast from Czechia who primarily develops graphical applications for the GNOME platform in my spare time.
 
 My favorite programming language is Python, and my go-to libraries are GTK and Libadwaita. In addition to coding, I contribute Czech translations to various open-source projects.
 
 As for my setup, I run the latest version of Fedora Silverblue with GNOME 🖥️. I started using 🐧 Linux in 2020 (specifically Linux Mint Cinnamon) and have been 👨‍💻 coding since late 2021.
 
-## Contact
-#### ✉️ vikdevelop@proton.me
-
-# Stats
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vikdevelop&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=vikdevelop&include_all_commits=true&theme=transparent)
 
 # My Apps
@@ -61,3 +58,6 @@ Simple CLI AppImage Package Manager
 Simple Python script for post-configuration of the Fedora Linux distro
 
 [![Repo Card](https://github-stats-extended.vercel.app/api/pin?username=vikdevelop&repo=vikdevelop%2Ffedora-postinstall-config&theme=transparent)](https://github.com/vikdevelop/fedora-postinstall-config)
+
+
+</div>
