@@ -1,17 +1,15 @@
 <div align=center>
-  <img align="center" width="128" height="128" src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/83600218?s=400&u=d30959d4727970aa7701bdf8a7f862313fca56fb&v=4&h=128&w=128&fit=cover&mask=circle&maxage=7d">
+  <img align="center" width="120" height="120" src="https://images.weserv.nl/?url=https://avatars.githubusercontent.com/u/83600218?v=4?s=400&u=d30959d4727970aa7701bdf8a7f862313fca56fb&v=4&h=128&w=128&fit=cover&mask=circle&maxage=7d">
 <h1 align=center><i>vikdevelop</i></h1>
 
 </div>
 
 # About Me
-I am a Linux software enthusiast from Czechia who develops primarily the graphical applications for the GNOME platform, in my spare time.
+I am a Linux software enthusiast from Czechia who primarily develops graphical applications for the GNOME platform in my spare time.
 
-My favorite programming language is Python, and my favorite libraries are Gtk and LibAdwaita.
-In addition to coding, I contribute Czech translations to many open source projects.
+My favorite programming language is Python, and my go-to libraries are GTK and Libadwaita. In addition to coding, I contribute Czech translations to various open-source projects.
 
-In terms of the Linux distribution used, I'm using Fedora Silverblue with GNOME 🖥️ in the latest version.
-I started using 🐧Linux in 2020; it was about Linux Mint Cinnamon, and I've been 👨‍💻 coding since the end of 2021.
+As for my setup, I run the latest version of Fedora Silverblue with GNOME 🖥️. I started using 🐧 Linux in 2020 (specifically Linux Mint Cinnamon) and have been 👨‍💻 coding since late 2021.
 
 ## Contact
 #### ✉️ vikdevelop@proton.me
